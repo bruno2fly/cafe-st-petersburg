@@ -257,6 +257,7 @@ export const menuChapters: MenuChapter[] = [
       },
       {
         name: "Chicken Tabaka",
+        image: "/images/menu-new/chicken-tabaka.jpg",
         price: 36,
         description: "Pan-pressed young chicken, marinated with garlic and spices, then crisped to golden perfection and served juicy and aromatic.",
       },
