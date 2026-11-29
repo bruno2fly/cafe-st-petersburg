@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect, useRef } from "react";
+import Link from "next/link";
 import { siteData } from "@/lib/site-data";
 import { menuChapters } from "@/lib/menu-data";
 import { MenuSidebar } from "@/components/menu/MenuSidebar";
@@ -66,6 +67,15 @@ export default function MenuPage() {
         </div>
       </div>
 
+      <div className="mx-auto max-w-4xl px-4 pb-10 text-sm text-[#2C1810]/70 sm:px-6">
+        <p>★ House favorite. Prices subject to change.</p>
+        <p className="mt-2">
+          Before placing your order, please inform your server if a person in your party has a food allergy. An 18%
+          gratuity is added for parties of 6 or more. Consuming raw or undercooked meats, poultry, seafood, shellfish, or
+          eggs may increase your risk of foodborne illness.
+        </p>
+      </div>
+
       {/* Order & Reservation CTA Banner */}
       <section className="bg-[#3B5323] py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
@@ -90,6 +100,12 @@ export default function MenuPage() {
             >
               Make a Reservation
             </a>
+            <Link
+              href="/drinks"
+              className="inline-flex rounded-md border-2 border-white/60 px-8 py-4 font-semibold text-white transition hover:bg-white/10"
+            >
+              Drinks & Bar Menu
+            </Link>
           </div>
         </div>
       </section>

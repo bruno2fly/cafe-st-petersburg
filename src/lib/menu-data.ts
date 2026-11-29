@@ -38,32 +38,48 @@ export const menuChapters: MenuChapter[] = [
   {
     id: "weekly-specials",
     title: "Weekly Specials",
-    storyIntro: "Rotating dishes our kitchen is excited about right now — available for a limited time.",
+    storyIntro: "Our chef’s rotating selection. Ask your server what’s on this week.",
     heroImage: HERO_IMAGES.mains,
     bgColor: "cream",
     items: [
       {
-        name: "Baked Sea Bass",
-        price: 41,
-        description: "Oven-roasted sea bass served with a vibrant sauce vierge of tomatoes, herbs, olive oil, and fresh lemon.",
-      },
-      {
-        name: "Caribbean Salad",
-        price: 19,
-        priceLabel: "$19 / $36",
-        description: "Chicken, mango, and mixed greens topped with almonds and tossed in an orange-honey dressing.",
-      },
-      {
-        name: "Smoked Eel Salad",
-        price: 19,
-        priceLabel: "$19 / $36",
-        description: "A refined mix of fresh salad greens, cucumber, nutty dressing, and smoked eel.",
+        name: "Mushroom Julienne",
+        price: 12,
+        priceLabel: "3 pcs  $12\n6 pcs  $24",
+        description: "Mushrooms baked in a creamy sauce under melted cheese, served in small cups.",
       },
       {
         name: "Signature Beef Crêpes",
         price: 18,
-        priceLabel: "4 pieces  $18\n8 pieces  $32",
-        description: "Our house-made French crêpes filled with tender, slow-cooked seasoned beef — an Eastern European classic elevated.",
+        priceLabel: "4 pcs  $18\n8 pcs  $32",
+        description: "House-made thin crêpes filled with tender, slow-cooked seasoned beef.",
+      },
+      {
+        name: "Caribbean Salad",
+        price: 19,
+        priceLabel: "$19 · for two $36",
+        description: "Chicken, mango and mixed greens with almonds and an orange-honey dressing. Contains almonds.",
+      },
+      {
+        name: "Smoked Eel Salad",
+        price: 19,
+        priceLabel: "$19 · for two $36",
+        description: "Fresh greens and cucumber with a nutty dressing and smoked eel.",
+      },
+      {
+        name: "Beef Stroganoff ★",
+        price: 30,
+        description: "Tender strips of beef in a creamy mushroom sauce, served with mashed potatoes and pickles — a Russian classic.",
+      },
+      {
+        name: "Herring Under a Fur Coat",
+        price: 32,
+        description: "Festive layered salad of herring, potato, carrot and beet with mayonnaise — for the table.",
+      },
+      {
+        name: "Baked Sea Bass",
+        price: 41,
+        description: "Oven-roasted sea bass with a bright sauce vierge of tomatoes, herbs, olive oil and lemon.",
       },
     ],
   },
@@ -184,14 +200,14 @@ export const menuChapters: MenuChapter[] = [
       {
         name: "Alaska Finest Red Caviar",
         price: 45,
-        priceLabel: "1.76oz (50g)  $45\n3.58oz (100g)  $75",
+        priceLabel: "1.76oz (50g)  $45\n3.53oz (100g)  $75",
         image: "/images/food/blini-red-caviar.jpg",
         description: "Premium Alaskan salmon roe with a vibrant pop, clean ocean flavor, and delicate salinity.",
       },
       {
         name: "Roe Acipenser Black Caviar",
         price: 95,
-        priceLabel: "1.76oz (50g)  $95\n3.58oz (100g)  $160",
+        priceLabel: "1.76oz (50g)  $95\n3.53oz (100g)  $160",
         image: "/images/food/blackcaviar.png",
         description: "Premium Acipenser sturgeon black caviar, prized for its delicate texture and refined flavor.",
       },
@@ -292,7 +308,7 @@ export const menuChapters: MenuChapter[] = [
     items: [
       {
         name: "Napoleon Cake",
-        price: 13,
+        price: 14,
         description: "Layer upon layer of flaky pastry sheets separated by sweet pastry cream, a classic indulgence with a delicate crunch.",
       },
       {

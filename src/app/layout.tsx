@@ -71,6 +71,7 @@ const restaurantJsonLd = {
   servesCuisine: ["Russian", "Ukrainian", "Eastern European"],
   acceptsReservations: siteData.reservationUrl,
   menu: `${siteData.siteUrl}/menu`,
+  hasMenu: [`${siteData.siteUrl}/menu`, `${siteData.siteUrl}/drinks`],
   openingHoursSpecification: [
     { "@type": "OpeningHoursSpecification", dayOfWeek: "Thursday", opens: "17:00", closes: "23:00" },
     { "@type": "OpeningHoursSpecification", dayOfWeek: "Friday", opens: "17:00", closes: "01:00" },

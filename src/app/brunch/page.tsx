@@ -171,7 +171,7 @@ export default function BrunchPage() {
                     <h4 className="font-serif text-xl font-semibold text-[#2C1810]">
                       Knyazheskiy: Two Fried Eggs with Brynza & Scallions
                     </h4>
-                    <span className="font-semibold text-[#3B5323]">$14</span>
+                    <span className="font-semibold text-[#3B5323]">$16</span>
                   </div>
                   <p className="mt-2 text-[#2C1810]/85">
                     Two sunny-side-up eggs finished with fresh scallions and crumbled
@@ -190,7 +190,7 @@ export default function BrunchPage() {
                     <h4 className="font-serif text-xl font-semibold text-[#2C1810]">
                       Kupecheskiy: Farmer&apos;s Eggs with Kielbasa
                     </h4>
-                    <span className="font-semibold text-[#3B5323]">$17</span>
+                    <span className="font-semibold text-[#3B5323]">$18</span>
                   </div>
                   <p className="mt-2 text-[#2C1810]/85">
                     Two eggs served with grilled Polish kielbasa crafted from premium
@@ -291,71 +291,52 @@ export default function BrunchPage() {
             <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               <article className="rounded-xl border border-[#2C1810]/10 bg-white p-4 shadow-sm">
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
-                  <h4 className="font-serif font-semibold text-[#2C1810]">Handmade Pelmeni</h4>
-                  <span className="font-semibold text-[#3B5323]">$23</span>
+                  <h4 className="font-serif font-semibold text-[#2C1810]">Buckwheat</h4>
+                  <span className="font-semibold text-[#3B5323]">$10</span>
                 </div>
-                <p className="mt-1 text-sm text-[#2C1810]/85">Dumplings filled with seasoned veal and pork.</p>
-                <p className="mt-1 text-xs text-[#2C1810]/50">Allergens: Gluten</p>
+                <p className="mt-1 text-sm text-[#2C1810]/85">Traditional buckwheat simmered in rich beef broth.</p>
               </article>
               <article className="rounded-xl border border-[#2C1810]/10 bg-white p-4 shadow-sm">
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
-                  <h4 className="font-serif font-semibold text-[#2C1810]">Handmade Vareniki (Savory)</h4>
-                  <span className="font-semibold text-[#3B5323]">$21</span>
+                  <h4 className="font-serif font-semibold text-[#2C1810]">Classic Garden Salad</h4>
+                  <span className="font-semibold text-[#3B5323]">$16</span>
                 </div>
-                <p className="mt-1 text-sm text-[#2C1810]/85">Dumplings filled with potatoes and topped with creamy white mushrooms.</p>
-                <p className="mt-1 text-xs text-[#2C1810]/50">Allergens: Gluten, Dairy</p>
+                <p className="mt-1 text-sm text-[#2C1810]/85">Cucumbers, tomatoes, radishes and fragrant herbs, dressed your way: sour cream, oil or mayonnaise.</p>
               </article>
               <article className="rounded-xl border border-[#2C1810]/10 bg-white p-4 shadow-sm">
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
-                  <h4 className="font-serif font-semibold text-[#2C1810]">Olivier Salad (Classic)</h4>
-                  <span className="font-semibold text-[#3B5323]">$17</span>
-                </div>
-                <p className="mt-1 text-sm text-[#2C1810]/85">Traditional potato salad with peas, carrots, pickles, roasted chicken, and creamy mayonnaise.</p>
-              </article>
-              <article className="rounded-xl border border-[#2C1810]/10 bg-white p-4 shadow-sm">
-                <div className="flex flex-wrap items-baseline justify-between gap-2">
-                  <h4 className="font-serif font-semibold text-[#2C1810]">Herring Under a Fur Coat</h4>
-                  <span className="font-semibold text-[#3B5323]">$17</span>
-                </div>
-                <p className="mt-1 text-sm text-[#2C1810]/85">Layered beets, potatoes, carrots, eggs, and herring with light mayonnaise.</p>
-              </article>
-              <article className="rounded-xl border border-[#2C1810]/10 bg-white p-4 shadow-sm">
-                <div className="flex flex-wrap items-baseline justify-between gap-2">
-                  <h4 className="font-serif font-semibold text-[#2C1810]">Liver Pâté</h4>
-                  <span className="font-semibold text-[#3B5323]">$17</span>
-                </div>
-                <p className="mt-1 text-sm text-[#2C1810]/85">Smooth chicken liver pâté served with honey, sea salt, and crispy crostini.</p>
-              </article>
-              <article className="rounded-xl border border-[#2C1810]/10 bg-white p-4 shadow-sm">
-                <div className="flex flex-wrap items-baseline justify-between gap-2">
-                  <h4 className="font-serif font-semibold text-[#2C1810]">Layered Salmon Crêpes</h4>
+                  <h4 className="font-serif font-semibold text-[#2C1810]">Borscht ★</h4>
                   <span className="font-semibold text-[#3B5323]">$19</span>
                 </div>
-                <p className="mt-1 text-sm text-[#2C1810]/85">Thin crêpes layered with cream cheese, house-cured salmon, capers, and dill.</p>
-              </article>
-              <article className="rounded-xl border border-[#2C1810]/10 bg-white p-4 shadow-sm">
-                <div className="flex flex-wrap items-baseline justify-between gap-2">
-                  <h4 className="font-serif font-semibold text-[#2C1810]">Borscht</h4>
-                  <span className="font-semibold text-[#3B5323]">$18</span>
-                </div>
-                <p className="mt-1 text-sm text-[#2C1810]/85">Traditional beet soup with beef, vegetables, sour cream, rye bread, and salo.</p>
-                <p className="mt-1 text-xs text-[#2C1810]/50">Allergens: Gluten</p>
+                <p className="mt-1 text-sm text-[#2C1810]/85">Our signature beet soup with beef and vegetables, served with sour cream, dark rye bread, salo and fresh scallion.</p>
               </article>
               <article className="rounded-xl border border-[#2C1810]/10 bg-white p-4 shadow-sm">
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
                   <h4 className="font-serif font-semibold text-[#2C1810]">Solyanka</h4>
-                  <span className="font-semibold text-[#3B5323]">$18</span>
+                  <span className="font-semibold text-[#3B5323]">$19</span>
                 </div>
-                <p className="mt-1 text-sm text-[#2C1810]/85">Hearty tomato-based soup with assorted cured meats, olives, lemon, sour cream, and bread.</p>
-                <p className="mt-1 text-xs text-[#2C1810]/50">Allergens: Gluten</p>
+                <p className="mt-1 text-sm text-[#2C1810]/85">Hearty tomato-based soup with assorted cured meats, olives and lemon. Sour cream on the side.</p>
+              </article>
+              <article className="rounded-xl border border-[#2C1810]/10 bg-white p-4 shadow-sm">
+                <div className="flex flex-wrap items-baseline justify-between gap-2">
+                  <h4 className="font-serif font-semibold text-[#2C1810]">Handmade Vareniki</h4>
+                  <span className="font-semibold text-[#3B5323]">$24</span>
+                </div>
+                <p className="mt-1 text-sm text-[#2C1810]/85">Dumplings filled with mashed potato, topped with creamy white mushrooms.</p>
+              </article>
+              <article className="rounded-xl border border-[#2C1810]/10 bg-white p-4 shadow-sm">
+                <div className="flex flex-wrap items-baseline justify-between gap-2">
+                  <h4 className="font-serif font-semibold text-[#2C1810]">Handmade Pelmeni ★</h4>
+                  <span className="font-semibold text-[#3B5323]">$26</span>
+                </div>
+                <p className="mt-1 text-sm text-[#2C1810]/85">Hand-formed dumplings filled with seasoned veal and pork.</p>
               </article>
               <article className="rounded-xl border border-[#2C1810]/10 bg-white p-4 shadow-sm">
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
                   <h4 className="font-serif font-semibold text-[#2C1810]">Baked Salmon</h4>
-                  <span className="font-semibold text-[#3B5323]">$33</span>
+                  <span className="font-semibold text-[#3B5323]">$35</span>
                 </div>
-                <p className="mt-1 text-sm text-[#2C1810]/85">Fresh salmon fillet baked until tender and flaky, finished with lemon and herbs.</p>
-                <p className="mt-1 text-xs text-[#2C1810]/50">Allergens: Fish</p>
+                <p className="mt-1 text-sm text-[#2C1810]/85">Fresh salmon fillet baked until tender and flaky, finished with lemon and herbs, served with vegetables.</p>
               </article>
             </div>
           </div>
@@ -368,56 +349,24 @@ export default function BrunchPage() {
             <div className="mt-6 space-y-4">
               <article className="rounded-xl border border-[#2C1810]/10 bg-white p-5 shadow-sm">
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
-                  <h4 className="font-serif font-semibold text-[#2C1810]">Alaska Finest Red Caviar — 2 oz (56 g)</h4>
-                  <span className="font-semibold text-[#3B5323]">$30</span>
+                  <h4 className="font-serif font-semibold text-[#2C1810]">Alaska Finest Red Caviar</h4>
+                  <span className="font-semibold text-[#3B5323]">1.76 oz (50 g) $45 · 3.53 oz (100 g) $75</span>
                 </div>
                 <p className="mt-2 text-[#2C1810]/85">Premium Alaskan salmon roe with a vibrant pop, clean ocean flavor, and delicate salinity.</p>
               </article>
               <article className="rounded-xl border border-[#2C1810]/10 bg-white p-5 shadow-sm">
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
-                  <h4 className="font-serif font-semibold text-[#2C1810]">Roe Acipenser Black Caviar — 2 oz (56 g)</h4>
-                  <span className="font-semibold text-[#3B5323]">$95</span>
+                  <h4 className="font-serif font-semibold text-[#2C1810]">Roe Acipenser Black Caviar</h4>
+                  <span className="font-semibold text-[#3B5323]">1.76 oz (50 g) $95 · 3.53 oz (100 g) $160</span>
                 </div>
                 <p className="mt-2 text-[#2C1810]/85">Premium Acipenser sturgeon black caviar, prized for its delicate texture and clean, refined flavor.</p>
               </article>
-              <article className="rounded-xl border border-[#2C1810]/10 bg-white p-4 shadow-sm">
+              <article className="rounded-xl border border-[#2C1810]/10 bg-white p-5 shadow-sm">
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
-                  <h4 className="font-serif font-semibold text-[#2C1810]">Add Blini</h4>
-                  <span className="font-semibold text-[#3B5323]">$2 each</span>
+                  <h4 className="font-serif font-semibold text-[#2C1810]">Add Oladushki</h4>
+                  <span className="font-semibold text-[#3B5323]">$1 each</span>
                 </div>
-                <p className="mt-1 text-sm text-[#2C1810]/85">Traditional Eastern European thin pancakes, popular for their versatility and ability to pair with both savory and sweet toppings.</p>
-                <p className="mt-1 text-xs text-[#2C1810]/50">Allergens: Fish, Gluten, Dairy, Eggs</p>
-              </article>
-            </div>
-          </div>
-
-          {/* Sides */}
-          <div className="mt-16">
-            <h3 className="text-lg font-serif font-bold text-[#2C1810] sm:text-xl">
-              Sides
-            </h3>
-            <div className="mt-6 grid gap-4 sm:grid-cols-3">
-              <article className="rounded-xl border border-[#2C1810]/10 bg-white p-4 shadow-sm">
-                <div className="flex flex-wrap items-baseline justify-between gap-2">
-                  <h4 className="font-serif font-semibold text-[#2C1810]">Baked Potatoes</h4>
-                  <span className="font-semibold text-[#3B5323]">$10</span>
-                </div>
-                <p className="mt-1 text-sm text-[#2C1810]/85">Rustic oven-roasted potatoes.</p>
-              </article>
-              <article className="rounded-xl border border-[#2C1810]/10 bg-white p-4 shadow-sm">
-                <div className="flex flex-wrap items-baseline justify-between gap-2">
-                  <h4 className="font-serif font-semibold text-[#2C1810]">Buckwheat</h4>
-                  <span className="font-semibold text-[#3B5323]">$10</span>
-                </div>
-                <p className="mt-1 text-sm text-[#2C1810]/85">Traditional buckwheat simmered in rich beef broth for deep, savory flavor.</p>
-              </article>
-              <article className="rounded-xl border border-[#2C1810]/10 bg-white p-4 shadow-sm">
-                <div className="flex flex-wrap items-baseline justify-between gap-2">
-                  <h4 className="font-serif font-semibold text-[#2C1810]">Shopskiy Salad</h4>
-                  <span className="font-semibold text-[#3B5323]">$17</span>
-                </div>
-                <p className="mt-1 text-sm text-[#2C1810]/85">Tomatoes, cucumbers, peppers, onions, and grated sirene cheese, lightly dressed with oil.</p>
-                <p className="mt-1 text-xs text-[#2C1810]/50">Allergens: Dairy</p>
+                <p className="mt-2 text-[#2C1810]/85">Traditional mini pancakes — perfect with caviar.</p>
               </article>
             </div>
           </div>
