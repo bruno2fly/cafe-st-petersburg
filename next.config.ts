@@ -4,6 +4,11 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: "/drinks",
+        destination: "/menu?tab=bar",
+        permanent: true,
+      },
+      {
         source: "/tasting",
         destination: "/",
         permanent: false,

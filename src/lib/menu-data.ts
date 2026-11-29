@@ -29,7 +29,7 @@ const HERO_IMAGES = {
   caviar: "/images/food/blini-red-caviar.jpg",
   salads: "/images/food/Cafe St. Petersburg_Caesar with chicken_01092025_014.jpg",
   soups: "/images/food/borscht.jpg",
-  mains: "/images/food/beef-stroganoff.jpg",
+  mains: "/images/menu-new/beef-stroganoff.jpg",
   sides: "/images/food/Cafe St. Petersburg_mushroom vareniki_01092025_035.jpg",
   desserts: "/images/food/honey-cake.jpg",
 };
@@ -56,23 +56,27 @@ export const menuChapters: MenuChapter[] = [
       },
       {
         name: "Caribbean Salad",
+        image: "/images/menu-new/caribbean-salad.jpg",
         price: 19,
         priceLabel: "$19 · for two $36",
         description: "Chicken, mango and mixed greens with almonds and an orange-honey dressing. Contains almonds.",
       },
       {
         name: "Smoked Eel Salad",
+        image: "/images/menu-new/smoked-eel-salad.jpg",
         price: 19,
         priceLabel: "$19 · for two $36",
         description: "Fresh greens and cucumber with a nutty dressing and smoked eel.",
       },
       {
         name: "Beef Stroganoff ★",
+        image: "/images/menu-new/beef-stroganoff.jpg",
         price: 30,
         description: "Tender strips of beef in a creamy mushroom sauce, served with mashed potatoes and pickles — a Russian classic.",
       },
       {
         name: "Herring Under a Fur Coat",
+        image: "/images/menu-new/herring-fur-coat.jpg",
         price: 32,
         description: "Festive layered salad of herring, potato, carrot and beet with mayonnaise — for the table.",
       },
@@ -93,7 +97,7 @@ export const menuChapters: MenuChapter[] = [
       {
         name: "Traditional Hand Pies (Pirozhki)",
         price: 7,
-        image: "/images/food/pirozhki-new.jpg",
+        image: "/images/menu-new/pirozhki.jpg",
         description: "Baked hand pies filled with a variety of savory fillings. Selection varies — ask your server for details.",
       },
       {
@@ -121,6 +125,7 @@ export const menuChapters: MenuChapter[] = [
       },
       {
         name: "Salo Platter",
+        image: "/images/menu-new/salo-platter.jpg",
         price: 18,
         description: "Pieces of cured pork lard with mustard — traditional, bold, and melt-in-the-mouth.",
       },
@@ -129,6 +134,12 @@ export const menuChapters: MenuChapter[] = [
         price: 29,
         image: "/images/food/Cafe St. Petersburg_meat platter_01092025_032.jpg",
         description: "Assortment of cured and roasted meats, served with mustard.",
+      },
+      {
+        name: "Cured Fish Platter",
+        price: 34,
+        image: "/images/menu-new/cured-fish-platter.jpg",
+        description: "Herring, lightly salted salmon and smoked butterfish, with potatoes, pickled onion and lemon.",
       },
     ],
   },
@@ -147,7 +158,7 @@ export const menuChapters: MenuChapter[] = [
       {
         name: "Caesar Salad",
         price: 16,
-        image: "/images/food/Cafe St. Petersburg_Caesar with chicken_01092025_014.jpg",
+        image: "/images/menu-new/caesar-chicken.jpg",
         description: "Romaine lettuce with parmesan and creamy caesar dressing. Add Chicken +$5 | Add Shrimp +$7",
       },
       {
@@ -214,7 +225,7 @@ export const menuChapters: MenuChapter[] = [
       {
         name: "Add Oladushki",
         price: 1,
-        image: "/images/food/Cafe St. Petersburg_Blini with red caviar_01092025_005.jpg",
+        image: "/images/menu-new/oladushki.jpg",
         description: "Traditional Eastern European thin pancakes, perfect with caviar (per each).",
       },
     ],
@@ -235,7 +246,7 @@ export const menuChapters: MenuChapter[] = [
       {
         name: "Handmade Pelmeni",
         price: 26,
-        image: "/images/food/pelmeni-new.jpg",
+        image: "/images/food/Cafe St. Petersburg_pelmeni_01092025_045.jpg",
         description: "Classic Eastern European dumplings, hand-formed and filled with seasoned veal and pork.",
       },
       {
@@ -288,6 +299,7 @@ export const menuChapters: MenuChapter[] = [
       },
       {
         name: "Garlic Roasted Potatoes with Mushrooms",
+        image: "/images/menu-new/garlic-potatoes-mushrooms.jpg",
         price: 10,
         description: "Crispy roasted potatoes tossed with garlic and mushrooms.",
       },
@@ -308,6 +320,7 @@ export const menuChapters: MenuChapter[] = [
     items: [
       {
         name: "Napoleon Cake",
+        image: "/images/menu-new/napoleon-cake.jpg",
         price: 14,
         description: "Layer upon layer of flaky pastry sheets separated by sweet pastry cream, a classic indulgence with a delicate crunch.",
       },
@@ -326,7 +339,7 @@ export const menuChapters: MenuChapter[] = [
       {
         name: "Cherry Vareniki",
         price: 19,
-        image: "/images/food/Cafe St. Petersburg_vareniki_01092025_073.jpg",
+        image: "/images/menu-new/cherry-vareniki.jpg",
         description: "Tender dumplings filled with sweet cherries, served with sour cream.",
       },
     ],

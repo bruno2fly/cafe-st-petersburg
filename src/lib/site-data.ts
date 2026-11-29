@@ -41,7 +41,6 @@ export const navLinks = {
   main: [
     { href: "/", label: "Home" },
     { href: "/menu", label: "Menu" },
-    { href: "/drinks", label: "Drinks" },
     { href: "/brunch", label: "Weekend Brunch" },
     { href: "/catering", label: "Catering" },
     { href: "/events", label: "Events" },
@@ -54,7 +53,6 @@ export const navLinks = {
   more: [] as { href: string; label: string }[],
   footer: [
     { href: "/menu", label: "Menu" },
-    { href: "/drinks", label: "Drinks" },
     { href: "/brunch", label: "Weekend Brunch" },
     { href: "/catering", label: "Catering" },
     { href: "/events", label: "Events" },

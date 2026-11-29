@@ -7,7 +7,7 @@ const URL = `${siteData.siteUrl}/menu`;
 export const metadata: Metadata = {
   title: "Menu",
   description:
-    "Explore our full menu of authentic Eastern European cuisine. Blini & caviar, appetizers, soups, main courses, desserts, and more.",
+    "Full menu of Café St. Petersburg in Newton Centre: Eastern European kitchen with prices and photos, bar menu with signature cocktails, house-infused vodka and wine, and weekend brunch.",
   alternates: { canonical: URL },
 };
 
