@@ -118,12 +118,6 @@ export const menuChapters: MenuChapter[] = [
         description: "Cured herring with tender potatoes and thinly sliced onions.",
       },
       {
-        name: "Classic Chicken Liver Pâté",
-        price: 17,
-        image: "/images/food/chicken-liver-pate-new.jpg",
-        description: "Smooth and creamy pâté, served with honey and rye crisps.",
-      },
-      {
         name: "Salo Platter",
         image: "/images/menu-new/salo-platter.jpg",
         price: 18,
