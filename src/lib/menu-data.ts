@@ -240,7 +240,7 @@ export const menuChapters: MenuChapter[] = [
       {
         name: "Handmade Pelmeni",
         price: 26,
-        image: "/images/food/Cafe St. Petersburg_pelmeni_01092025_045.jpg",
+        image: "/images/menu-new/pelmeni.jpg",
         description: "Classic Eastern European dumplings, hand-formed and filled with seasoned veal and pork.",
       },
       {

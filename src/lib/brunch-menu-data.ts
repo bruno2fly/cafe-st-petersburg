@@ -65,7 +65,7 @@ export const brunchSections: SimpleSection[] = [
       { name: "Borscht ★", price: 19, image: "/images/food/borscht.jpg" },
       { name: "Solyanka", price: 19, image: "/images/food/solyanka-new.jpg" },
       { name: "Handmade Vareniki", price: 24, image: "/images/food/Cafe St. Petersburg_mushroom vareniki_01092025_035.jpg" },
-      { name: "Handmade Pelmeni ★", price: 26, image: "/images/food/Cafe St. Petersburg_pelmeni_01092025_045.jpg" },
+      { name: "Handmade Pelmeni ★", price: 26, image: "/images/menu-new/pelmeni.jpg" },
       { name: "Baked Salmon", price: 35, image: "/images/food/Cafe St. Petersburg_salmon_01092025_061.jpg" },
     ],
   },
