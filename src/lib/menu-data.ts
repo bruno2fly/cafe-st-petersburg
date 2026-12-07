@@ -37,23 +37,11 @@ const HERO_IMAGES = {
 export const menuChapters: MenuChapter[] = [
   {
     id: "weekly-specials",
-    title: "Weekly Specials",
-    storyIntro: "Our chef’s rotating selection. Ask your server what’s on this week.",
+    title: "December Specials",
+    storyIntro: "Our chef’s specials for December, available for a limited time.",
     heroImage: HERO_IMAGES.mains,
     bgColor: "cream",
     items: [
-      {
-        name: "Mushroom Julienne",
-        price: 12,
-        priceLabel: "3 pcs  $12\n6 pcs  $24",
-        description: "Mushrooms baked in a creamy sauce under melted cheese, served in small cups.",
-      },
-      {
-        name: "Signature Beef Crêpes",
-        price: 18,
-        priceLabel: "4 pcs  $18\n8 pcs  $32",
-        description: "House-made thin crêpes filled with tender, slow-cooked seasoned beef.",
-      },
       {
         name: "Caribbean Salad",
         image: "/images/menu-new/caribbean-salad.jpg",
@@ -62,28 +50,19 @@ export const menuChapters: MenuChapter[] = [
         description: "Chicken, mango and mixed greens with almonds and an orange-honey dressing. Contains almonds.",
       },
       {
-        name: "Smoked Eel Salad",
-        image: "/images/menu-new/smoked-eel-salad.jpg",
-        price: 19,
-        priceLabel: "$19 · for two $36",
-        description: "Fresh greens and cucumber with a nutty dressing and smoked eel.",
+        name: "Tiger Shrimp Tails in Sauce Vierge",
+        price: 33,
+        description: "Tiger shrimp tails in a bright sauce vierge with cherry tomatoes, black and green olives, and capers.",
       },
       {
-        name: "Beef Stroganoff ★",
-        image: "/images/menu-new/beef-stroganoff.jpg",
-        price: 30,
-        description: "Tender strips of beef in a creamy mushroom sauce, served with mashed potatoes and pickles — a Russian classic.",
-      },
-      {
-        name: "Herring Under a Fur Coat",
-        image: "/images/menu-new/herring-fur-coat.jpg",
-        price: 32,
-        description: "Festive layered salad of herring, potato, carrot and beet with mayonnaise — for the table.",
-      },
-      {
-        name: "Baked Sea Bass",
+        name: "Sea Bass in Sauce Vierge",
         price: 41,
-        description: "Oven-roasted sea bass with a bright sauce vierge of tomatoes, herbs, olive oil and lemon.",
+        description: "Sea bass with a bright sauce vierge of cherry tomatoes, olives, capers, herbs and olive oil.",
+      },
+      {
+        name: "Navy-Style Macaroni (Makarony po-Flotski)",
+        price: 28,
+        description: "A comforting classic: pasta tossed with savory seasoned ground beef and onions.",
       },
     ],
   },
