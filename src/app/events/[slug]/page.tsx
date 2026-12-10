@@ -111,7 +111,7 @@ function isReservationLink(url: string) {
   return url.includes("opentable.com") || url.includes("toast.app") || url.includes("toasttab.com");
 }
 
-function TicketButton({ url }: { url: string }) {
+function TicketButton({ url, label }: { url: string; label?: string }) {
   if (url.startsWith("tel:")) {
     return (
       <a
@@ -130,7 +130,7 @@ function TicketButton({ url }: { url: string }) {
         rel="noopener noreferrer"
         className="inline-flex w-full items-center justify-center rounded-md bg-[#3B5323] px-8 py-4 font-semibold text-white transition hover:bg-[#4a6b2d] sm:w-auto"
       >
-        {isReservationLink(url) ? "Reserve Now" : "Get Tickets"}
+        {label ?? (isReservationLink(url) ? "Reserve Now" : "Get Tickets")}
       </a>
       {url.includes("silaquiz.com") && (
         <p className="mt-2 text-sm text-[#2C1810]/70">
@@ -203,7 +203,7 @@ export default async function EventPage({ params }: Props) {
 
           {event.ticketUrl && (
             <div className="mt-6">
-              <TicketButton url={event.ticketUrl} />
+              <TicketButton url={event.ticketUrl} label={event.ticketLabel} />
             </div>
           )}
 
@@ -279,7 +279,7 @@ export default async function EventPage({ params }: Props) {
                 </ul>
               )}
               <div className="mt-4">
-                <TicketButton url={event.ticketUrl!} />
+                <TicketButton url={event.ticketUrl!} label={event.ticketLabel} />
               </div>
             </section>
           )}
@@ -300,6 +300,7 @@ export default async function EventPage({ params }: Props) {
             </a>
           </section>
 
+          {!event.hideReserve && (
           <section className="mt-10 rounded-xl bg-[#F9F6F0] p-5 sm:p-6">
             <h2 className={h2}>Plan your night: Reserve a table</h2>
             <p className="mt-2 text-[#2C1810]/85">
@@ -317,6 +318,7 @@ export default async function EventPage({ params }: Props) {
               Reserve a Table
             </a>
           </section>
+          )}
         </div>
       </article>
 

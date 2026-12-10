@@ -37,6 +37,10 @@ export type EventItem = {
   /** Informational notice (e.g. holiday closure): no Event schema, not in sitemap. */
   isNotice?: boolean;
   menuImage?: string;
+  /** Custom label for the ticket button. */
+  ticketLabel?: string;
+  /** Hide the "Reserve a table" block (e.g. when online table booking is closed). */
+  hideReserve?: boolean;
   menuSections?: { title: string; items: string[] }[];
 };
 
@@ -184,6 +188,40 @@ export const events: EventItem[] = [
     eventType: "LIVE MUSIC",
   },
   {
+    id: "t-xmas-piano-dec17",
+    slug: "christmas-piano-evening-dec-17",
+    title: "A Magical Christmas Piano Evening: Live Music & Dinner",
+    date: "Thursday, December 17, 2026",
+    time: "7:00 – 9:00 PM",
+    repeats: false,
+    featured: true,
+    imageWide: true,
+    image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199510666%2F3004228937633%2F1%2Foriginal.20261209-212800?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e801c611cf2117b1ac9ebe2d5cb1ee19",
+    alt: "Christmas live piano evening with dinner at Café St. Petersburg, Newton Centre MA",
+    description:
+      "Holiday classics on live piano over a candle-lit Eastern European dinner. Two sets, 7–9 PM. A cozy Christmas date night in Newton Centre.",
+    body: [
+      "Get into the holiday spirit with an evening of beautiful live piano: Christmas classics and timeless melodies played in two sets with a short intermission, right in our dining room.",
+      "Settle in with a warm Eastern European dinner and our December specials, a glass of wine or a festive cocktail. Perfect for a date night, a holiday outing with friends, or a quiet Christmas evening out near Boston.",
+      "Dinner and drinks are ordered à la carte. Seating is limited, so save your spot on Eventbrite and call (617) 762-7830 to reserve your table.",
+    ],
+    highlights: [
+      "Christmas classics on live piano",
+      "Two sets with a short intermission",
+      "Dinner, December specials & cocktails",
+      "Cozy holiday date night",
+    ],
+    schedule: ["7:00 PM: First set", "Short intermission", "Second set until 9:00 PM"],
+    priceLines: ["Save your spot on Eventbrite", "Dinner & drinks à la carte, charged separately", "Table reservations: (617) 762-7830"],
+    startISO: "2026-12-17T19:00:00-05:00",
+    endISO: "2026-12-17T21:00:00-05:00",
+    seoTitle: "Christmas Piano Evening & Dinner · Newton, MA · Dec 17",
+    seoDescription:
+      "Live Christmas piano and dinner in Newton Centre: holiday classics in two sets, Eastern European cuisine and cocktails. Thu, Dec 17, 7–9 PM. Save your spot.",
+    ticketUrl: "https://www.eventbrite.com/e/2006346378026",
+    eventType: "LIVE MUSIC",
+  },
+  {
     id: "t-kids-xmas-dec27",
     slug: "kids-christmas-carnival-dec-27",
     title: "Christmas Carnival for Kids: Santa, Snow Queen & Holiday Show",
@@ -273,11 +311,11 @@ export const events: EventItem[] = [
       "Ring in 2027 at our masquerade ball: gala dinner, live music, show program, contests and a photo booth. Early Bird $275 until Dec 15.",
     body: [
       "Celebrate New Year's Eve at Café St. Petersburg with a masquerade ball: a full gala dinner, live music, a show program, contests and a photo booth, from 9 PM until 2 AM.",
-      "Formal or masquerade attire is encouraged. Seating is limited, so book early. Questions about the menu or drinks: (617) 762-7830. A New Year's Eve party near Boston with Eastern European flair.",
+      "Formal or masquerade attire is encouraged. Seating is limited and entry is by gala ticket only (no online table reservations on Dec 31), so book early. Questions about the menu or drinks: (617) 762-7830. A New Year's Eve party near Boston with Eastern European flair.",
     ],
     highlights: ["Gala dinner", "Live music & show program", "Contests and photo booth", "Masquerade / formal attire"],
     schedule: ["9:00 PM: Guests arrive, gala dinner", "Midnight: Welcome 2027", "Until 2:00 AM: Music & dancing"],
-    priceLines: ["Early Bird: $275 + 7% tax per person (until Dec 15)", "From Dec 16: $299 per person", "Festive banquet dinner and entertainment included", "Special beverage offers: call (617) 762-7830", "Limited seating"],
+    priceLines: ["Early Bird: $275 per person + tax & Eventbrite fees (about $315.83 total), until Dec 15", "From Dec 16: $299 per person + tax & fees", "Festive banquet dinner and entertainment included", "Special beverage offers: call (617) 762-7830", "Limited seating"],
     menuImage: "/images/events/nye-2027-gala-menu.png",
     menuSections: [
       { title: "Cold Appetizers & Salads", items: ["Assorted Pickles", "Shuba: Layered Herring Salad", "Red Caviar", "Fish Platter (Salmon, Butterfish & Potatoes)", "Assorted Meat Platter", "Eel Salad", "Olivier Salad"] },
@@ -295,6 +333,8 @@ export const events: EventItem[] = [
     seoDescription:
       "New Year's Eve 2027 masquerade ball near Boston: gala dinner, live music, show and photo booth. Dec 31, 9 PM–2 AM, Newton Centre. Early Bird $275. Get tickets.",
     ticketUrl: "https://www.eventbrite.com/e/2004631979213?aff=oddtdtcreator",
+    ticketLabel: "Buy Gala Tickets",
+    hideReserve: true,
     eventType: "ENTERTAINMENT",
   },
   {
@@ -1906,38 +1946,10 @@ export const events: EventItem[] = [
     eventType: "LIVE MUSIC",
   },
   {
-    id: "69",
-    slug: "live-piano-night-dec17",
-    title: "Live Piano Night",
-    date: "Thursday, December 17, 2026",
-    time: "7:00 – 9:00 PM",
-    repeats: true,
-    image: "/images/events/live-piano-night.png",
-    alt: "Live Piano Night at Cafe St. Petersburg",
-    description:
-      "Join us every Thursday for an intimate evening of live piano music at Cafe St. Petersburg. Relax with soulful melodies, exceptional Eastern European cuisine, and curated wines in a warm, elegant setting. 57-1 Union St, Newton Centre, MA. Call (617) 467-3555.",
-    ticketUrl: "https://toast.app/r/cafe-st-petersburg-57-union-st-1",
-    eventType: "LIVE MUSIC",
-  },
-  {
     id: "70",
     slug: "live-piano-night-dec24",
     title: "Live Piano Night",
     date: "Thursday, December 24, 2026",
-    time: "7:00 – 9:00 PM",
-    repeats: true,
-    image: "/images/events/live-piano-night.png",
-    alt: "Live Piano Night at Cafe St. Petersburg",
-    description:
-      "Join us every Thursday for an intimate evening of live piano music at Cafe St. Petersburg. Relax with soulful melodies, exceptional Eastern European cuisine, and curated wines in a warm, elegant setting. 57-1 Union St, Newton Centre, MA. Call (617) 467-3555.",
-    ticketUrl: "https://toast.app/r/cafe-st-petersburg-57-union-st-1",
-    eventType: "LIVE MUSIC",
-  },
-  {
-    id: "71",
-    slug: "live-piano-night-dec31",
-    title: "Live Piano Night",
-    date: "Thursday, December 31, 2026",
     time: "7:00 – 9:00 PM",
     repeats: true,
     image: "/images/events/live-piano-night.png",
