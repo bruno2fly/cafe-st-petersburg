@@ -1946,20 +1946,6 @@ export const events: EventItem[] = [
     eventType: "LIVE MUSIC",
   },
   {
-    id: "70",
-    slug: "live-piano-night-dec24",
-    title: "Live Piano Night",
-    date: "Thursday, December 24, 2026",
-    time: "7:00 – 9:00 PM",
-    repeats: true,
-    image: "/images/events/live-piano-night.png",
-    alt: "Live Piano Night at Cafe St. Petersburg",
-    description:
-      "Join us every Thursday for an intimate evening of live piano music at Cafe St. Petersburg. Relax with soulful melodies, exceptional Eastern European cuisine, and curated wines in a warm, elegant setting. 57-1 Union St, Newton Centre, MA. Call (617) 467-3555.",
-    ticketUrl: "https://toast.app/r/cafe-st-petersburg-57-union-st-1",
-    eventType: "LIVE MUSIC",
-  },
-  {
     id: "72",
     slug: "kids-halloween-party-nov1",
     title: "Kids Halloween Party",

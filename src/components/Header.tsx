@@ -2,8 +2,10 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import Image from "next/image";
 import { siteData } from "@/lib/site-data";
+import { getEventBySlug } from "@/lib/events-data";
 
 const NAV_ITEMS = [
   { label: "Menu", href: "/menu" },
@@ -16,6 +18,10 @@ const NAV_ITEMS = [
 
 export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const pathname = usePathname();
+  const ev = pathname?.startsWith("/events/") ? getEventBySlug(pathname.split("/")[2] ?? "") : undefined;
+  const ticketsOnly = !!(ev?.hideReserve && ev.ticketUrl);
+  const ctaHref = ticketsOnly ? ev!.ticketUrl! : siteData.reservationUrl;
 
   useEffect(() => {
     if (mobileMenuOpen) {
@@ -66,12 +72,12 @@ export function Header() {
               {siteData.phone}
             </a>
             <a
-              href={siteData.reservationUrl}
+              href={ctaHref}
               target="_blank"
               rel="noopener noreferrer"
               className="rounded-md bg-[#3B5323] px-4 py-2 font-semibold text-white transition hover:bg-[#4a6b2d]"
             >
-              Reserve
+              {ticketsOnly ? "Buy Tickets" : "Reserve"}
             </a>
           </div>
 
@@ -117,12 +123,12 @@ export function Header() {
                 {siteData.phone}
               </a>
               <a
-                href={siteData.reservationUrl}
+                href={ctaHref}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="block rounded-md bg-[#3B5323] py-3 text-center font-semibold text-white"
               >
-                Reserve a Table
+                {ticketsOnly ? (ev?.ticketLabel ?? "Buy Tickets") : "Reserve a Table"}
               </a>
             </div>
           </nav>
