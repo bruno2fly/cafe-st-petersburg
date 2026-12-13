@@ -104,8 +104,8 @@ export default function HomePage() {
             <Link href="/menu" className="group cursor-pointer overflow-hidden rounded-2xl bg-white shadow-lg transition hover:shadow-xl block">
               <div className="relative aspect-[4/3] overflow-hidden">
                 <FoodImage
-                  src="/images/food/Cafe St. Petersburg_beef stroganoff_01092025_002.jpg"
-                  alt="Beef Stroganoff with sides"
+                  src="/images/menu-new/pelmeni.jpg"
+                  alt="Handmade pelmeni at Café St. Petersburg"
                   fill
                   className="object-cover transition group-hover:scale-105"
                   sizes="(max-width: 768px) 100vw, 33vw"
@@ -113,11 +113,11 @@ export default function HomePage() {
               </div>
               <div className="p-6">
                 <h3 className="font-serif text-xl font-semibold text-[#2C1810]">
-                  Beef Stroganoff
+                  Handmade Pelmeni
                 </h3>
                 <p className="mt-2 text-[#2C1810]/80">
-                  Tender beef in a rich, creamy sauce with mushrooms, served over
-                  buttery noodles.
+                  Small hand-made dumplings filled with veal and pork, served with
+                  sour cream. Russia&apos;s favorite comfort food.
                 </p>
               </div>
             </Link>

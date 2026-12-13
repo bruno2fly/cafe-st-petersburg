@@ -12,6 +12,8 @@ import {
 import { siteData } from "@/lib/site-data";
 import { EventsCalendar } from "@/components/EventsCalendar";
 
+export const revalidate = 3600;
+
 type Props = { params: Promise<{ slug: string }> };
 
 const BRAND = "Café St. Petersburg";

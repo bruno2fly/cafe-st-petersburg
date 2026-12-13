@@ -4,6 +4,11 @@ const MONTH_ABBR: Record<string, string> = {
   November: "NOV", December: "DEC",
 };
 
+/** NYE Early Bird runs through Dec 15, 2026 (Boston time). */
+function nyeEarlyBird() {
+  return Date.now() < Date.parse("2026-12-16T00:00:00-05:00");
+}
+
 export type EventItem = {
   id: string;
   slug: string;
@@ -188,43 +193,9 @@ export const events: EventItem[] = [
     eventType: "LIVE MUSIC",
   },
   {
-    id: "t-xmas-piano-dec17",
-    slug: "christmas-piano-evening-dec-17",
-    title: "A Magical Christmas Piano Evening: Live Music & Dinner",
-    date: "Thursday, December 17, 2026",
-    time: "7:00 – 9:00 PM",
-    repeats: false,
-    featured: true,
-    imageWide: true,
-    image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199510666%2F3004228937633%2F1%2Foriginal.20261209-212800?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e801c611cf2117b1ac9ebe2d5cb1ee19",
-    alt: "Christmas live piano evening with dinner at Café St. Petersburg, Newton Centre MA",
-    description:
-      "Holiday classics on live piano over a candle-lit Eastern European dinner. Two sets, 7–9 PM. A cozy Christmas date night in Newton Centre.",
-    body: [
-      "Get into the holiday spirit with an evening of beautiful live piano: Christmas classics and timeless melodies played in two sets with a short intermission, right in our dining room.",
-      "Settle in with a warm Eastern European dinner and our December specials, a glass of wine or a festive cocktail. Perfect for a date night, a holiday outing with friends, or a quiet Christmas evening out near Boston.",
-      "Dinner and drinks are ordered à la carte. Seating is limited, so save your spot on Eventbrite and call (617) 762-7830 to reserve your table.",
-    ],
-    highlights: [
-      "Christmas classics on live piano",
-      "Two sets with a short intermission",
-      "Dinner, December specials & cocktails",
-      "Cozy holiday date night",
-    ],
-    schedule: ["7:00 PM: First set", "Short intermission", "Second set until 9:00 PM"],
-    priceLines: ["Save your spot on Eventbrite", "Dinner & drinks à la carte, charged separately", "Table reservations: (617) 762-7830"],
-    startISO: "2026-12-17T19:00:00-05:00",
-    endISO: "2026-12-17T21:00:00-05:00",
-    seoTitle: "Christmas Piano Evening & Dinner · Newton, MA · Dec 17",
-    seoDescription:
-      "Live Christmas piano and dinner in Newton Centre: holiday classics in two sets, Eastern European cuisine and cocktails. Thu, Dec 17, 7–9 PM. Save your spot.",
-    ticketUrl: "https://www.eventbrite.com/e/2006346378026",
-    eventType: "LIVE MUSIC",
-  },
-  {
     id: "t-kids-xmas-dec27",
     slug: "kids-christmas-carnival-dec-27",
-    title: "Christmas Carnival for Kids: Santa, Snow Queen & Holiday Show",
+    title: "Christmas Carnival for Kids: Santa, the Grinch & Snow Queen",
     date: "Sunday, December 27, 2026",
     time: "12:00 – 2:30 PM",
     repeats: false,
@@ -254,6 +225,47 @@ export const events: EventItem[] = [
     eventType: "FAMILY PROGRAMS",
   },
   {
+    id: "t-old-new-year-2027",
+    slug: "old-new-year-2027-movie-masquerade",
+    title: "Old New Year 2027: Movie Masquerade",
+    date: "Friday, January 15, 2027",
+    time: "7:30 PM – 1:00 AM",
+    repeats: false,
+    featured: true,
+    imageWide: true,
+    image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198644958%2F3004228937633%2F1%2Foriginal.20261124-222215?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.487&fp-y=0.193&s=760b8d9e4da6683c1dbb26b9f679a30a",
+    alt: "Old New Year 2027 movie masquerade costume party at Café St. Petersburg, Newton Centre MA",
+    description:
+      "A costume party inspired by classic Soviet film comedies: festive dinner included, movie-themed contests, gifts, music and dancing. $85 + tax.",
+    body: [
+      "Celebrate the Old New Year the way it deserves: a costume party inspired by classic Soviet film comedies. Festive dinner included, movie-themed contests, gifts, music and dancing all night.",
+      "Dress code required: come as your favorite classic movie character. There is a prize for the best costume, and a professional photographer and photo booth to capture every look.",
+      "Drinks are not included. Tables are for 4 or more guests; smaller parties may be seated at a shared table.",
+    ],
+    highlights: [
+      "Festive dinner included",
+      "Movie-themed contests & gifts",
+      "Music & dancing",
+      "Professional photographer & photo booth",
+      "Prize for the best costume",
+    ],
+    schedule: ["7:30 PM: Guests arrive, festive dinner", "Contests, music & dancing", "Until 1:00 AM"],
+    priceLines: [
+      "$85 per person + 7% tax (about $90.95)",
+      "Festive dinner included · drinks not included",
+      "Dress code: your favorite classic movie character",
+      "Tables for 4+; smaller parties may share a table",
+    ],
+    offers: [{ name: "General admission", price: 85 }],
+    startISO: "2027-01-15T19:30:00-05:00",
+    endISO: "2027-01-16T01:00:00-05:00",
+    seoTitle: "Old New Year 2027 Movie Masquerade · Newton, MA · Jan 15",
+    seoDescription:
+      "Old New Year costume party inspired by classic Soviet film comedies: dinner, contests, music, dancing and photo booth. Fri, Jan 15, 7:30 PM, Newton Centre. $85.",
+    ticketUrl: "https://www.eventbrite.com/e/2005427047283",
+    eventType: "ENTERTAINMENT",
+  },
+  {
     id: "t-nye-2027",
     slug: "new-years-eve-masquerade-ball-2027",
     title: "New Year's Eve Masquerade Ball 2027: Gala Dinner, Live Music & Show",
@@ -264,15 +276,20 @@ export const events: EventItem[] = [
     imageWide: true,
     image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197656884%2F3004228937633%2F1%2Foriginal.20261110-051516?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=729eb4bbd5a2c100879df40b6d06e0ec",
     alt: "New Year's Eve masquerade ball at Café St. Petersburg, Newton MA",
-    description:
-      "Ring in 2027 at our masquerade ball: gala dinner, live music, show program, contests and a photo booth. Early Bird $275 until Dec 15.",
+    get description() {
+      return `Ring in 2027 at our masquerade ball: gala dinner, live music, show program, contests and a photo booth. ${nyeEarlyBird() ? "Early Bird $275 until Dec 15." : "$299 per person + tax & fees."}`;
+    },
     body: [
       "Celebrate New Year's Eve at Café St. Petersburg with a masquerade ball: a full gala dinner, live music, a show program, contests and a photo booth, from 9 PM until 2 AM.",
       "Formal or masquerade attire is encouraged. Seating is limited and entry is by gala ticket only (no online table reservations on Dec 31), so book early. Questions about the menu or drinks: (617) 762-7830. A New Year's Eve party near Boston with Eastern European flair.",
     ],
     highlights: ["Gala dinner", "Live music & show program", "Contests and photo booth", "Masquerade / formal attire"],
     schedule: ["9:00 PM: Guests arrive, gala dinner", "Midnight: Welcome 2027", "Until 2:00 AM: Music & dancing"],
-    priceLines: ["Early Bird: $275 per person + tax & Eventbrite fees (about $315.83 total), until Dec 15", "From Dec 16: $299 per person + tax & fees", "Festive banquet dinner and entertainment included", "Special beverage offers: call (617) 762-7830", "Limited seating"],
+    get priceLines() {
+      return nyeEarlyBird()
+        ? ["Early Bird: $275 per person + tax & Eventbrite fees (about $315.83 total), until Dec 15", "From Dec 16: $299 per person + tax & Eventbrite fees", "Festive banquet dinner and entertainment included", "Special beverage offers: call (617) 762-7830", "Limited seating"]
+        : ["$299 per person + tax & Eventbrite fees", "Festive banquet dinner and entertainment included", "Special beverage offers: call (617) 762-7830", "Limited seating"];
+    },
     menuImage: "/images/events/nye-2027-gala-menu.png",
     menuSections: [
       { title: "Cold Appetizers & Salads", items: ["Assorted Pickles", "Shuba: Layered Herring Salad", "Red Caviar", "Fish Platter (Salmon, Butterfish & Potatoes)", "Assorted Meat Platter", "Eel Salad", "Olivier Salad"] },
@@ -280,15 +297,19 @@ export const events: EventItem[] = [
       { title: "Main Courses", items: ["Duck with Mandarin Sauce", "Pozharsky Chicken Cutlets", "Ribeye Steak with Pepper Sauce & Truffles"] },
       { title: "Dessert", items: ["Assorted Fresh Fruit"] },
     ],
-    offers: [
-      { name: "Early Bird", price: 275 },
-      { name: "General admission", price: 299 },
-    ],
+    get offers() {
+      return nyeEarlyBird()
+        ? [
+            { name: "Early Bird", price: 275 },
+            { name: "General admission", price: 299 },
+          ]
+        : [{ name: "General admission", price: 299 }];
+    },
     startISO: "2026-12-31T21:00:00-05:00",
     endISO: "2027-01-01T02:00:00-05:00",
     seoTitle: "New Year's Eve Masquerade Ball 2027 · Newton, MA",
     seoDescription:
-      "New Year's Eve 2027 masquerade ball near Boston: gala dinner, live music, show and photo booth. Dec 31, 9 PM–2 AM, Newton Centre. Early Bird $275. Get tickets.",
+      "New Year's Eve 2027 masquerade ball near Boston: gala dinner, live music, show and photo booth. Dec 31, 9 PM–2 AM, Newton Centre. Tickets from $275. Get tickets.",
     ticketUrl: "https://www.eventbrite.com/e/2004631979213?aff=oddtdtcreator",
     ticketLabel: "Buy Gala Tickets",
     hideReserve: true,
