@@ -15,7 +15,7 @@ const PHOTOS: { src: string; en: string; ru: string }[] = [
   { src: "/holiday/dishes/eel-salad.jpg", en: "Eel Salad · Premium", ru: "Салат с угрём · Premium" },
   { src: "/holiday/dishes/rack-of-lamb.jpg", en: "Rack of Lamb · Premium", ru: "Каре баранины · Premium" },
   { src: "/holiday/dishes/syrniki.jpg", en: "Syrniki · our gift", ru: "Сырники · в подарок" },
-  { src: "/images/menu-new/napoleon-cake.jpg", en: "Napoleon Cake · our gift", ru: "Торт «Наполеон» · в подарок" },
+  { src: "/holiday/dishes/napoleon.jpg", en: "Napoleon Cake · our gift", ru: "Торт «Наполеон» · в подарок" },
 ];
 
 const T = {
@@ -122,21 +122,28 @@ export function NewYearCateringLanding() {
   return (
     <div className="bg-[#FBF8F1] pb-24 lg:pb-0" lang={lang}>
       {/* Hero */}
-      <header className="relative isolate overflow-hidden bg-[#0f4a2c]">
-        <div
+      <header className="relative isolate min-h-[88svh] overflow-hidden bg-black lg:min-h-0">
+        <video
+          className="absolute inset-0 -z-20 h-full w-full object-cover"
+          src="/holiday/catering-hero.mp4"
+          poster="/holiday/catering-hero-poster.jpg"
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="metadata"
           aria-hidden="true"
-          className="absolute inset-0 -z-10 opacity-[0.08]"
-          style={{ backgroundImage: "radial-gradient(#c9a24f 1.3px, transparent 1.3px)", backgroundSize: "24px 24px" }}
         />
+        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-b from-black/55 via-black/45 to-black/75 lg:bg-gradient-to-r lg:from-black/75 lg:via-black/50 lg:to-black/30" />
         <div className="mx-auto max-w-7xl px-4 pt-5 sm:px-6">
           <div className="flex justify-end">
             <Toggle dark />
           </div>
         </div>
-        <div className="mx-auto grid max-w-7xl items-center gap-8 px-4 pb-10 pt-4 sm:px-6 sm:pb-14 lg:grid-cols-[1fr_1.15fr] lg:pb-20">
+        <div className="mx-auto grid max-w-7xl items-center gap-8 px-4 pb-12 pt-10 sm:px-6 sm:pb-14 lg:grid-cols-[1fr_1.15fr] lg:pb-20 lg:pt-4">
           <div className="text-center lg:text-left">
             <p className="text-xs font-semibold uppercase tracking-[0.3em] text-[#c9a24f]">{t.kicker}</p>
-            <h1 className="mt-4 font-serif text-4xl font-bold leading-tight text-white sm:text-5xl lg:text-6xl">{t.h1}</h1>
+            <h1 className="mt-4 font-serif text-4xl font-bold leading-tight text-white drop-shadow-[0_2px_12px_rgba(0,0,0,.6)] sm:text-5xl lg:text-6xl">{t.h1}</h1>
             <p className="mt-4 text-lg text-white/85">{t.lead}</p>
             <div className="mt-6 flex flex-wrap justify-center gap-3 lg:justify-start">
               <span className="rounded-full bg-[#7a1f2b] px-4 py-2 font-serif text-lg font-bold text-[#f1d38a]">Classic $95</span>
@@ -159,7 +166,7 @@ export function NewYearCateringLanding() {
               </a>
             </div>
           </div>
-          <div className="relative">
+          <div className="relative hidden lg:block">
             <Image
               src={t.heroImg}
               alt={t.heroAlt}
@@ -181,10 +188,10 @@ export function NewYearCateringLanding() {
           {PHOTOS.map((p) => (
             <figure
               key={p.src}
-              className="w-[62%] shrink-0 snap-start overflow-hidden rounded-2xl bg-white shadow-md ring-1 ring-[#c9a24f]/30 sm:w-auto"
+              className="w-[62%] shrink-0 snap-start overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-black/5 sm:w-auto"
             >
               <div className="relative aspect-square">
-                <Image src={p.src} alt={`${p.en}, Café St. Petersburg`} fill sizes="(max-width: 640px) 62vw, 25vw" className="object-cover" />
+                <Image src={p.src} alt={`${p.en}, Café St. Petersburg`} fill sizes="(max-width: 640px) 62vw, 25vw" className="object-contain p-2" />
               </div>
               <figcaption className="px-3 py-2 text-center text-sm font-semibold text-[#0f4a2c]">{ru ? p.ru : p.en}</figcaption>
             </figure>
@@ -229,8 +236,8 @@ export function NewYearCateringLanding() {
       </section>
 
       {/* Final CTA */}
-      <section className="relative isolate mt-12 overflow-hidden bg-[#0f4a2c] py-14 text-center">
-        <Image src="/images/menu-new/table-served.jpg" alt="" fill sizes="100vw" className="-z-10 object-cover opacity-20" />
+      <section className="relative isolate mt-12 overflow-hidden bg-black py-14 text-center">
+        <Image src="/images/menu-new/table-served.jpg" alt="" fill sizes="100vw" className="-z-10 object-cover opacity-35" />
         <div className="mx-auto max-w-3xl px-4">
           <h2 className="font-serif text-3xl font-bold text-white sm:text-4xl">{t.finalTitle}</h2>
           <p className="mt-2 text-white/80">{t.finalSub}</p>
@@ -244,7 +251,7 @@ export function NewYearCateringLanding() {
       </section>
 
       {/* Mobile sticky call bar */}
-      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-[#c9a24f]/40 bg-[#0f4a2c]/95 px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur lg:hidden">
+      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-[#c9a24f]/40 bg-black/85 px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur lg:hidden">
         <div className="mx-auto grid max-w-md grid-cols-[1fr_auto_auto] gap-2">
           <a href={ORDER_TEL} className="glow-btn rounded-full bg-[#c9a24f] py-3 text-center font-bold text-[#0f4a2c]">
             📞 {t.callShort}
