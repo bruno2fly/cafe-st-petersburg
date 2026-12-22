@@ -5,6 +5,7 @@ import { getUpcomingEvents } from "@/lib/events-data";
 import { EventsCalendar } from "@/components/EventsCalendar";
 import { HeroBanner } from "@/components/HeroBanner";
 import { TequilaNightModal } from "@/components/TequilaNightModal";
+import { HolidayEvents } from "@/components/holiday/HolidayEvents";
 
 // Revalidate every 12 hours so past events automatically stop showing
 export const revalidate = 43200;
@@ -68,6 +69,9 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* New Year 2027 holiday events (auto-hides after Jan 16) */}
+      <HolidayEvents />
 
       {/* Signature Dishes */}
       <section className="bg-white py-20 sm:py-28">

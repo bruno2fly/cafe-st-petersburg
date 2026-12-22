@@ -225,6 +225,35 @@ export const events: EventItem[] = [
     eventType: "FAMILY PROGRAMS",
   },
   {
+    id: "t-lobster-jan2",
+    slug: "party-continues-lobster-jan-2",
+    title: "The Party Continues! Whole Lobster + Beer $20",
+    date: "Saturday, January 2, 2027",
+    time: "11:00 AM – 1:00 AM",
+    repeats: false,
+    featured: true,
+    imageWide: true,
+    image: "/holiday/lobster_party.jpg",
+    alt: "Whole lobster and beer for $20 at Café St. Petersburg, Newton Centre MA",
+    description:
+      "Keep celebrating on January 2: a whole lobster and a beer for $20, with live music, dancing, contests and a photo booth from 7:30 PM.",
+    body: [
+      "The holidays aren't over yet. On Saturday, January 2, we keep the party going: a whole lobster plus a beer for just $20 with your ticket.",
+      "We open at 11 AM. From 7:30 PM the evening program starts with live music, dancing, contests and a photo booth. Add holiday favorites like Olivier salad or herring under a fur coat from the menu.",
+    ],
+    highlights: ["Whole lobster + beer for $20", "Live music, dancing & contests from 7:30 PM", "Photo booth", "Holiday dishes available from the menu"],
+    schedule: ["11:00 AM: Restaurant opens", "7:30 PM: Live music, dancing & contests", "Until 1:00 AM"],
+    priceLines: ["$20 ticket: whole lobster + beer", "Other dishes and drinks from the menu, charged separately", "Bookings: (617) 762-7830"],
+    offers: [{ name: "Lobster + beer", price: 20 }],
+    startISO: "2027-01-02T11:00:00-05:00",
+    endISO: "2027-01-03T01:00:00-05:00",
+    seoTitle: "Whole Lobster + Beer $20 · Jan 2 Party · Newton, MA",
+    seoDescription:
+      "The party continues on Jan 2 at Café St. Petersburg, Newton Centre: whole lobster + beer for $20, live music, dancing and contests from 7:30 PM. Get tickets.",
+    ticketUrl: "https://www.eventbrite.com/e/2007330579800?aff=oddtdtcreator",
+    eventType: "ENTERTAINMENT",
+  },
+  {
     id: "t-old-new-year-2027",
     slug: "old-new-year-2027-movie-masquerade",
     title: "Old New Year 2027: Movie Masquerade",
@@ -262,7 +291,7 @@ export const events: EventItem[] = [
     seoTitle: "Old New Year 2027 Movie Masquerade · Newton, MA · Jan 15",
     seoDescription:
       "Old New Year costume party inspired by classic Soviet film comedies: dinner, contests, music, dancing and photo booth. Fri, Jan 15, 7:30 PM, Newton Centre. $85.",
-    ticketUrl: "https://www.eventbrite.com/e/2005427047283",
+    ticketUrl: "https://www.eventbrite.com/e/2005427047283?aff=oddtdtcreator",
     eventType: "ENTERTAINMENT",
   },
   {
