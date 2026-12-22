@@ -46,18 +46,6 @@ export const holidayCards: HolidayCard[] = [
     external: true,
   },
   {
-    id: "nye",
-    title: "New Year's Eve Masquerade Ball 2027",
-    dateLabel: "Thu Dec 31 · 9:00 PM – 2:00 AM",
-    until: "2026-12-31",
-    image:
-      "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197656884%2F3004228937633%2F1%2Foriginal.20261110-051516?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=729eb4bbd5a2c100879df40b6d06e0ec",
-    bullets: ["Gala dinner, live music & show", "Contests & photo booth", "Masquerade / formal attire"],
-    href: "https://www.eventbrite.com/e/2004631979213?aff=oddtdtcreator",
-    cta: "Buy Gala Tickets",
-    external: true,
-  },
-  {
     id: "lobster-jan2",
     title: "The Party Continues! Whole Lobster + Beer $20",
     dateLabel: "Sat Jan 2 · from 11 AM · party from 7:30 PM",

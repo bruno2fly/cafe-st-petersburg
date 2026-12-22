@@ -19,19 +19,12 @@ const ANNOUNCEMENTS: Announcement[] = [
     until: "2026-12-29",
     text: "🎄 New Year's Eve Catering: order by Dec 29, pickup Dec 31, 3–5 PM · (617) 762-7830",
     href: "/new-year-catering",
-    cta: "See menus",
+    cta: "Order now",
   },
   {
     id: "thanksgiving-2026",
     until: "2026-11-26",
     text: "We're closed Thursday, Nov 26 for Thanksgiving. See you Friday from 5 PM!",
-  },
-  {
-    id: "nye-2027",
-    until: "2026-12-31",
-    text: "New Year's Eve Masquerade Ball 2027 · Gala dinner, live music & show · Dec 31",
-    href: "/events/new-years-eve-masquerade-ball-2027",
-    cta: "See menu & tickets",
   },
 ];
 

@@ -23,13 +23,13 @@ export const metadata: Metadata = {
 };
 
 const PHOTOS = [
-  { src: "/images/food/olivier-salad.jpg", name: "Olivier Salad" },
-  { src: "/images/menu-new/herring-fur-coat.jpg", name: "Shuba · Herring Under a Fur Coat" },
-  { src: "/images/food/golubtsy-stuffed-cabbage.jpg", name: "Stuffed Cabbage Rolls" },
-  { src: "/images/menu-new/pirozhki.jpg", name: "Meat Pirozhki" },
-  { src: "/images/menu-new/chicken-tabaka.jpg", name: "Chicken Tabaka" },
-  { src: "/images/food/cafe-st-pete-rack-of-lamb.png", name: "Rack of Lamb (Premium)" },
-  { src: "/images/menu-new/smoked-eel-salad.jpg", name: "Eel Salad (Premium)" },
+  { src: "/holiday/dishes/olivier.jpg", name: "Olivier Salad" },
+  { src: "/holiday/dishes/shuba.jpg", name: "Shuba · Herring Under a Fur Coat" },
+  { src: "/holiday/dishes/golubtsy.jpg", name: "Stuffed Cabbage Rolls" },
+  { src: "/holiday/dishes/chicken-tabaka.jpg", name: "Chicken Tabaka" },
+  { src: "/holiday/dishes/eel-salad.jpg", name: "Eel Salad · Premium" },
+  { src: "/holiday/dishes/rack-of-lamb.jpg", name: "Rack of Lamb · Premium" },
+  { src: "/holiday/dishes/syrniki.jpg", name: "Syrniki · our gift" },
   { src: "/images/menu-new/napoleon-cake.jpg", name: "Napoleon Cake · our gift" },
 ];
 
