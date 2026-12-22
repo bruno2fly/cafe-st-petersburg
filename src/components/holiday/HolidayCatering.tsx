@@ -74,7 +74,7 @@ export function HolidayCatering({
             <article key={m.name} className="rounded-2xl border bg-white p-6 shadow-sm sm:p-8" style={{ borderColor: `${GOLD}66` }}>
               <div className="flex items-baseline justify-between gap-3 rounded-xl px-4 py-3 text-white" style={{ background: "#7a1f2b" }}>
                 <h2 className="font-serif text-2xl font-bold uppercase tracking-wide">{m.name}</h2>
-                <span className="font-serif text-3xl font-bold" style={{ color: "#f1d38a" }}>${m.price}</span>
+                <span className="text-right font-serif text-3xl font-bold" style={{ color: "#f1d38a" }}>${m.price}<span className="ml-1 font-sans text-xs font-semibold uppercase text-white/80">{ru ? "/ чел." : "/ person"}</span></span>
               </div>
               {m.sections.map((s) => (
                 <div key={s.title} className="mt-5">

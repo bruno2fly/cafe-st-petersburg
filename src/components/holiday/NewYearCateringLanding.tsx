@@ -21,6 +21,7 @@ const PHOTOS: { src: string; en: string; ru: string }[] = [
 const T = {
   ru: {
     kicker: "✦ Праздничный стол · 31 декабря ✦",
+    perPerson: "за человека",
     h1: "Если вы не можете прийти к нам — мы идём к вам!",
     lead: "Настоящий новогодний стол от наших поваров: салаты, горячие закуски и основные блюда. Остаётся только забрать 31 декабря.",
     terms: "Заказы до 29 декабря · Выдача 31 декабря, 15:00–17:00 · От 6 гостей",
@@ -46,6 +47,7 @@ const T = {
   },
   en: {
     kicker: "✦ New Year's Eve Feast 2027 ✦",
+    perPerson: "per person",
     h1: "Can't join us? We'll bring the celebration to you!",
     lead: "A full Eastern European New Year's table, cooked by our chefs and ready to pick up on December 31.",
     terms: "Order by Dec 29 · Pickup Dec 31, 3–5 PM · Minimum 6 guests",
@@ -139,6 +141,7 @@ export function NewYearCateringLanding() {
             <div className="mt-6 flex flex-wrap justify-center gap-3 lg:justify-start">
               <span className="rounded-full bg-[#7a1f2b] px-4 py-2 font-serif text-lg font-bold text-[#f1d38a]">Classic $95</span>
               <span className="rounded-full bg-[#7a1f2b] px-4 py-2 font-serif text-lg font-bold text-[#f1d38a]">Premium $120</span>
+              <span className="self-center text-sm font-semibold text-white/85">{t.perPerson}</span>
             </div>
             <p className="mt-4 text-sm font-semibold uppercase tracking-wide text-white/80">{t.terms}</p>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:justify-center lg:justify-start">

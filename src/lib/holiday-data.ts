@@ -29,7 +29,7 @@ export const holidayCards: HolidayCard[] = [
     until: "2026-12-29",
     image: "/holiday/catering_menu_en.jpg",
     imageFit: "contain",
-    bullets: ["Classic $95 · Premium $120", "Minimum 6 guests", "Gift: Napoleon cake, syrniki & chicken broth"],
+    bullets: ["Classic $95 · Premium $120 per person", "Minimum 6 guests", "Gift: Napoleon cake, syrniki & chicken broth"],
     href: "/new-year-catering",
     cta: "See the menus",
   },
