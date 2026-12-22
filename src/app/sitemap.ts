@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/tasting", freq: "monthly", priority: 0.7 },
     { path: "/our-story", freq: "yearly", priority: 0.6 },
     { path: "/catering", freq: "monthly", priority: 0.7 },
+    { path: "/new-year-catering", freq: "weekly", priority: 0.9 },
     { path: "/banquet", freq: "monthly", priority: 0.7 },
     { path: "/brunch", freq: "monthly", priority: 0.7 },
   ];

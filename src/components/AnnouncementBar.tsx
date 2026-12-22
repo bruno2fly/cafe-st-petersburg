@@ -18,7 +18,7 @@ const ANNOUNCEMENTS: Announcement[] = [
     id: "nye-catering-2026",
     until: "2026-12-29",
     text: "🎄 New Year's Eve Catering: order by Dec 29, pickup Dec 31, 3–5 PM · (617) 762-7830",
-    href: "/catering#new-year-catering",
+    href: "/new-year-catering",
     cta: "See menus",
   },
   {

@@ -7,7 +7,7 @@ import { cateringMenus, ORDER_PHONE, ORDER_TEL, OPENTABLE_URL, HOLIDAY_LOCATION 
 const GOLD = "#c9a24f";
 const GREEN = "#0f4a2c";
 
-export function HolidayCatering() {
+export function HolidayCatering({ compact = false }: { compact?: boolean }) {
   const [lang, setLang] = useState<"en" | "ru">("en");
   const t = cateringMenus[lang];
   const ru = lang === "ru";
@@ -35,6 +35,10 @@ export function HolidayCatering() {
           </div>
         </div>
 
+        {compact ? (
+          <h2 className="mt-6 text-center font-serif text-3xl font-bold text-[#0f4a2c] sm:text-4xl">{ru ? "Меню праздничного стола" : "The New Year's Eve menus"}</h2>
+        ) : (
+          <>
         <p className="mt-6 text-center text-xs font-semibold uppercase tracking-[0.25em]" style={{ color: GOLD }}>
           {ru ? "Праздничный стол · 31 декабря" : "New Year's Eve Feast 2027 · December 31"}
         </p>
@@ -52,6 +56,10 @@ export function HolidayCatering() {
             📞 {ru ? "Заказать" : "Call to order"} {ORDER_PHONE}
           </a>
         </div>
+
+          </>
+        )}
+        <p className="mx-auto mt-3 max-w-2xl text-center text-[15px] font-medium text-[#2C1810]/80">{compact ? t.order : null}</p>
 
         {/* Menu cards */}
         <div className="mt-10 grid gap-6 md:grid-cols-2">

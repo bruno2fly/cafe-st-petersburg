@@ -30,7 +30,7 @@ export const holidayCards: HolidayCard[] = [
     image: "/holiday/catering_menu_en.jpg",
     imageFit: "contain",
     bullets: ["Classic $95 · Premium $120", "Minimum 6 guests", "Gift: Napoleon cake, syrniki & chicken broth"],
-    href: "/catering",
+    href: "/new-year-catering",
     cta: "See the menus",
   },
   {
