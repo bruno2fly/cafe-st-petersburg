@@ -7,8 +7,15 @@ import { cateringMenus, ORDER_PHONE, ORDER_TEL, OPENTABLE_URL, HOLIDAY_LOCATION 
 const GOLD = "#c9a24f";
 const GREEN = "#0f4a2c";
 
-export function HolidayCatering({ compact = false }: { compact?: boolean }) {
-  const [lang, setLang] = useState<"en" | "ru">("en");
+export function HolidayCatering({
+  compact = false,
+  lang: controlledLang,
+}: {
+  compact?: boolean;
+  lang?: "en" | "ru";
+}) {
+  const [ownLang, setLang] = useState<"en" | "ru">("en");
+  const lang = controlledLang ?? ownLang;
   const t = cateringMenus[lang];
   const ru = lang === "ru";
 
@@ -19,7 +26,7 @@ export function HolidayCatering({ compact = false }: { compact?: boolean }) {
       <PineCorner className="pointer-events-none absolute -right-6 -top-6 w-40 -scale-x-100 opacity-70 sm:w-56" />
 
       <div className="relative mx-auto max-w-6xl px-4 pb-14 pt-12 sm:px-6 sm:pb-20 sm:pt-16">
-        <div className="flex justify-center">
+        {!controlledLang && <div className="flex justify-center">
           <div role="group" aria-label="Language" className="inline-flex rounded-full border border-[#c9a24f]/60 bg-white p-1 text-sm font-semibold">
             {(["en", "ru"] as const).map((l) => (
               <button
@@ -33,7 +40,7 @@ export function HolidayCatering({ compact = false }: { compact?: boolean }) {
               </button>
             ))}
           </div>
-        </div>
+        </div>}
 
         {compact ? (
           <h2 className="mt-6 text-center font-serif text-3xl font-bold text-[#0f4a2c] sm:text-4xl">{ru ? "Меню праздничного стола" : "The New Year's Eve menus"}</h2>
@@ -116,17 +123,17 @@ export function HolidayCatering({ compact = false }: { compact?: boolean }) {
           >
             📞 {ru ? "Заказать" : "Call to order"} {ORDER_PHONE}
           </a>
-          <LocationLine />
+          <LocationLine ru={ru} />
         </div>
       </div>
     </section>
   );
 }
 
-export function LocationLine({ light = false }: { light?: boolean }) {
+export function LocationLine({ light = false, ru = false }: { light?: boolean; ru?: boolean }) {
   return (
     <div className={`flex flex-col items-center gap-2 text-sm sm:flex-row sm:gap-4 ${light ? "text-white/85" : "text-[#2C1810]/75"}`}>
-      <span>📍 {HOLIDAY_LOCATION}</span>
+      <span>📍 {ru ? "57 Union St, Newton Centre · вход рядом с Santander Bank" : HOLIDAY_LOCATION}</span>
       <a
         href={OPENTABLE_URL}
         target="_blank"
@@ -134,7 +141,7 @@ export function LocationLine({ light = false }: { light?: boolean }) {
         className="rounded-full border px-5 py-2 font-semibold transition hover:bg-[#c9a24f] hover:text-[#0f4a2c]"
         style={{ borderColor: GOLD, color: light ? "#f1d38a" : GREEN }}
       >
-        Reserve a Table
+        {ru ? "Забронировать столик" : "Reserve a Table"}
       </a>
     </div>
   );
